@@ -1,0 +1,49 @@
+# Structure of the node
+To make your own controller please follow the convention :
+```
+- sailrobot
+    - src
+        - (node name)
+            - (node main file)
+            - (controller cpp)
+    - include
+        - (node name)
+            - (controller hpp)
+```
+
+# Controller Class
+To build your own controller class, derive from controller.hpp.
+All you have to do is implement the control method and return a geometry_msgs::Twist ROS Message :
+```
+virtual geometry_msgs::Twist control() = 0;
+```
+
+# Protected Members
+You have access to multiple methods and variables to help you implement your own controller :
+
+* gpsMsg (gps_common::GPSFix) : message containing GPS information of the boat
+* imuMsg (sensor_msgs::Imu) : message containing IMU information of the boat
+* windMsg (geometry_msgs::Pose2D) : message containing Wind Sensor information of the boat
+* n (ros::NodeHandle) : In case you want to subscribe to other topics
+
+These message are automatically received by the controller class at initialization.
+
+# Main Node
+Once you have finished coding your controller class, all you need now is to build the node file. This node basically has to create your Controller object et launch it. Here is a template of a node file : 
+```cpp
+#include "<node name>/<controller hpp>"
+
+int main(int argc, char **argv)
+{
+    <Controller Name> controller("Controller", 10);
+    controller.init(argc, argv);
+
+    while (ros::ok())
+    {
+	controller.loop();
+    }
+    
+    return 0;
+}
+```
+Replace the names in the angle brackets accordingly.
