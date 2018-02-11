@@ -29,7 +29,7 @@ You have access to multiple methods and variables to help you implement your own
 These message are automatically received by the controller class at initialization.
 
 # Main Node
-Once you have finished coding your controller class, all you need now is to build the node file. This node basically has to create your Controller object and loop the control algorithm by calling the function `loop()`. Here is a template of a node file : 
+Once you have finished coding your controller class, all you need now is to build the node file. This node basically creates your Controller object and loops through the control algorithm by calling the function `loop()`. Here is a template of a node file : 
 ```cpp
 #include "<node name>/<controller hpp>"
 
