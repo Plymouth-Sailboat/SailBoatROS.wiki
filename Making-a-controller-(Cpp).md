@@ -22,7 +22,7 @@ Here is a template of a controller with the bare minimum requirements :
 
 class MyController : public Controller{
         MyController(std::string name, int looprate) 
-            : Controller(name,looprate, CONTROLLER::MODE){}
+            : Controller(name,looprate, <CONTROLLER::MODE>){}
         
         public:
 		void setup(ros::NodeHandle* n);
