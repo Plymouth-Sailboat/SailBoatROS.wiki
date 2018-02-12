@@ -4,4 +4,4 @@ We will try to add as much autonomous sailboat controls as possible, test them a
 Please feel free to contact us if your algorithm seems worth putting in our boat ! [Contact Us](http://165.227.238.42/contact/)
 
 ## List of the Controls
-* [Potential Field](../Potential_Field)
+* [Potential Field](Potential_Field)
