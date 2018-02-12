@@ -13,10 +13,31 @@ To make your own controller please follow the convention :
 
 # Controller Class
 To build your own controller class, derive from controller.hpp.
-All you have to do is implement the control method and return a geometry_msgs::Twist ROS Message :
+Make sure to initialize the base class with the controller name, the loop rate and the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode).
+Here is a template of a controller with the bare minimum requirements :  
+
+\<MyController>.cpp
 ```cpp
-virtual geometry_msgs::Twist control() = 0;
+#include "controller.hpp"
+
+class MyController : public Controller{
+        MyController(std::string name, int looprate) : Controller(name,looprate, CONTROLLER::MODE){}
+        
+        public:
+		void setup(ros::NodeHandle* n);
+		geometry_msgs::Twist control();
+
+                ...
+};
 ```
+
+All you have to do is implement the control method and the setup method : 
+```cpp
+void setup(ros::NodeHandle* n);
+geometry_msgs::Twist control();
+```
+* The setup method is the method called at the start of the node. You can add subscribers, publishers or just initialize your variables.
+* The control method should return a geometry_msgs::Twist ROS Message.
 
 # Protected Members
 You have access to multiple methods and variables to help you implement your own controller :
