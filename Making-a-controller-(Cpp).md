@@ -21,7 +21,8 @@ Here is a template of a controller with the bare minimum requirements :
 #include "controller.hpp"
 
 class MyController : public Controller{
-        MyController(std::string name, int looprate) : Controller(name,looprate, CONTROLLER::MODE){}
+        MyController(std::string name, int looprate) 
+            : Controller(name,looprate, CONTROLLER::MODE){}
         
         public:
 		void setup(ros::NodeHandle* n);
