@@ -44,7 +44,7 @@ Once you have finished coding your controller class, all you need now is to buil
 ```python
 if __name__ == '__main__':
 	try:
-		controller = My_Controller('controller', 10, 0)
+		controller = My_Controller('controller', 10)
 		controller.init()
 		while not rospy.is_shutdown():
 			controller.loop()
