@@ -4,17 +4,24 @@ To make your own controller please follow the convention :
 - sailrobot
     - src
         - (node name)
-            - (node main file)
-            - (controller cpp)
-    - include
-        - (node name)
-            - (controller hpp)
+            - (main node file + controller class)
 ```
+Nothing stops you from separating the controller class and the main node file. The main node file only need a couple of lines to work.
 
 # Controller Class
 To build your own controller class, derive from controller.py.
 All you have to do is implement the control method and return a geometry_msgs::Twist ROS Message :
 
+```
+import sys
+sys.path.append('../')
+from controller import Controller
+
+class My_Controller(Controller):
+	def control(self):
+		#Add your control algorithm here
+                return TwistMessage
+```
 
 # Protected Members
 You have access to multiple methods and variables to help you implement your own controller :
@@ -27,4 +34,16 @@ You have access to multiple methods and variables to help you implement your own
 These message are automatically received by the controller class at initialization.
 
 # Main Node
-Once you have finished coding your controller class, all you need now is to build the node file. This node basically has to create your Controller object et launch it. Here is a template of a node file : 
+Once you have finished coding your controller class, all you need now is to build the node file. This node basically has to create your Controller object and launch it. Here is a template of a node file : 
+
+```
+if __name__ == '__main__':
+	try:
+		controller = My_Controller('controller', 10, 0)
+		controller.init()
+		while not rospy.is_shutdown():
+			controller.loop()
+	except rospy.ROSInterruptException:
+
+		pass
+```
