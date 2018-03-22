@@ -32,7 +32,7 @@ You have access to multiple methods and variables to help you implement your own
 * `n` (ros::NodeHandle) : In case you want to subscribe to other topics
 
 For instance, if you want to use the apparent wind angle, use `self.windMsg.theta`.
-These message are automatically received by the controller class at initialization.
+These messages are automatically received by the controller class at initialization.
 
 # Main Node
 Once you have finished coding your controller class, all you need now is to build the node file. This node basically has to create your Controller object and launch it. Here is a template of a node file : 
