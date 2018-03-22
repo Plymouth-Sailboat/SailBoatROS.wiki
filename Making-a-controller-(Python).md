@@ -31,6 +31,7 @@ You have access to multiple methods and variables to help you implement your own
 * `windMsg` ([geometry_msgs::Pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html)) : message containing Wind Sensor information of the boat
 * `n` (ros::NodeHandle) : In case you want to subscribe to other topics
 
+For instance, if you want to use the apparent wind angle, use `self.windMsg.theta`.
 These message are automatically received by the controller class at initialization.
 
 # Main Node
