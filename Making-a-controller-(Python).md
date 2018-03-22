@@ -10,7 +10,7 @@ Nothing stops you from separating the controller class and the main node file. T
 
 # Controller Class
 To build your own controller class, derive from controller.py.
-All you have to do is implement the control method and return a geometry_msgs::Twist ROS Message :
+All you have to do is implement the control method and return a [geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) ROS Message :
 
 ```python
 import sys
