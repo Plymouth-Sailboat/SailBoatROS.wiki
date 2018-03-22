@@ -38,7 +38,7 @@ void setup(ros::NodeHandle* n);
 geometry_msgs::Twist control();
 ```
 * The setup method is the method called at the start of the node. You can add subscribers, publishers or just initialize your variables.
-* The control method should return a [geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) ROS Message.
+* The control method should return a [geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) ROS Message according to the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode).
 
 # Protected Members
 You have access to multiple methods and variables to help you implement your own controller :
