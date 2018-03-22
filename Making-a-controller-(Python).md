@@ -16,6 +16,7 @@ All you have to do is implement the control method and return a [geometry_msgs::
 import sys
 sys.path.append('../')
 from controller import Controller
+import rospy
 
 class My_Controller(Controller):
 	def control(self):
