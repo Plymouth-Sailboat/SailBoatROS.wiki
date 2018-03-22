@@ -31,6 +31,7 @@ class MyController : public Controller{
                 ...
 };
 ```
+Edit `<CONTROLLER::MODE>` depending on the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) you want to use.
 
 All you have to do is implement the control method and the setup method : 
 ```cpp
