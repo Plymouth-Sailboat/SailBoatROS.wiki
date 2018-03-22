@@ -19,10 +19,13 @@ from controller import Controller
 import rospy
 
 class My_Controller(Controller):
+        def __init__(self, name, looprate):
+		Controller.__init__(self,name, looprate, <CONTROLLER::MODE>)
 	def control(self):
 		#Add your control algorithm here
                 return TwistMessage
 ```
+Edit `<CONTROLLER::MODE>` according to the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) you want to use.
 
 # Protected Members
 You have access to multiple methods and variables to help you implement your own controller :
