@@ -7,5 +7,13 @@ To make your own controller, a virtual class was made to ease your coding and fo
 # Controller Class
 We use OOP to ease your implementation. But for it to work, you need to follow the simple standards given in the guides above. You have to create a controller class, which will contain the control algorithm and it will then be instantiated by the main node.
 
+# Utilities Class
+We have added an utility class to help writing controllers. This class has to be imported in your controller if you want to use it : (Python) `import utilities`, (C++) `#include <utilities.hpp>`
+This class includes simple functions to calculate GPS distances between two GPS points, GPS bearing or tranform a Quaternion to euler angles : 
+* `GPSDist(latitude_1, longitude_1, latitude_2, longitude_2)` : calculates the distance between two GPS points
+* `GPSDistFast(latitude_1, longitude_1, latitude_2, longitude_2)` : same as above but faster and less accurate
+* `GPSBearing(latitude_1, longitude_1, latitude_2, longitude_2)` : calculates the departure bearing between two GPS points
+* `QuaternionToEuler(w, x, y, z)` : transforms Quaternion to Euler angles
+
 # Acting upon the boat
 The controller class and the control algorithm has to send a message to the boat to act upon its actuators. There are multiple modes as described in the [Arduino wiki](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) that will parse the message given to it and act accordingly.
