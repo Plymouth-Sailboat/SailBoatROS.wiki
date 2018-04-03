@@ -16,6 +16,7 @@ This class includes simple functions to calculate GPS distances between two GPS 
 * `QuaternionToEuler(w, x, y, z)` : transforms Quaternion to Euler angles
 
 To call those functions : (Python) once imported you can use the function directly, (C++) the functions are static so use as `Utility::GPSDist(...)`.
+Don't hesitate to look at the code directly : [Python](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/scripts/utilities.py)/[Cpp](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/src/utilities.cpp)
 
 # Acting upon the boat
 The controller class and the control algorithm has to send a message to the boat to act upon its actuators. There are multiple modes as described in the [Arduino wiki](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) that will parse the message given to it and act accordingly.
