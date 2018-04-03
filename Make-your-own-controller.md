@@ -15,5 +15,7 @@ This class includes simple functions to calculate GPS distances between two GPS 
 * `GPSBearing(latitude_1, longitude_1, latitude_2, longitude_2)` : calculates the departure bearing between two GPS points
 * `QuaternionToEuler(w, x, y, z)` : transforms Quaternion to Euler angles
 
+To call those functions : (Python) once imported you can use the function directly, (C++) the functions are static so use as `Utility::GPSDist(...)`.
+
 # Acting upon the boat
 The controller class and the control algorithm has to send a message to the boat to act upon its actuators. There are multiple modes as described in the [Arduino wiki](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) that will parse the message given to it and act accordingly.
