@@ -2,9 +2,8 @@
 To make your own controller please follow the convention :
 ```
 - sailrobot
-    - src
-        - (node name)
-            - (main node file + controller class)
+    - scripts
+        - (main node file + controller class)
 ```
 Nothing stops you from separating the controller class and the main node file. The main node file only needs a couple of lines to work.
 
