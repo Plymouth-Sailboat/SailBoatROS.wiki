@@ -33,6 +33,9 @@ You have access to multiple methods and variables to help you implement your own
 * `gpsMsg` ([gps_common::GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html)) : message containing GPS information of the boat
 * `imuMsg` ([sensor_msgs::Imu](http://docs.ros.org/api/sensor_msgs/html/msg/Imu.html)) : message containing IMU information of the boat
 * `windMsg` ([geometry_msgs::Pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html)) : message containing Wind Sensor information of the boat
+* `velMsg` ([geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html)) : message containing velocity of the boat from the IMU
+* `rudderAngle` (float) : float containing the actual rudder angle
+* `sailAngle` (float) : float containing the actual sail angle
 * `n` (ros::NodeHandle) : In case you want to subscribe to other topics
 
 For instance, if you want to use the apparent wind angle, use `self.windMsg.theta`.
