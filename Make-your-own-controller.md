@@ -15,7 +15,7 @@ This class includes simple functions to calculate GPS distances between two GPS 
 * `GPSBearing(latitude_1, longitude_1, latitude_2, longitude_2)` : calculates the departure bearing between two GPS points
 * `QuaternionToEuler(w, x, y, z)` : transforms Quaternion to Euler angles
 
-To call those functions : (Python) once imported you can use the function directly, (C++) the functions are static so use as `Utility::GPSDist(...)`.
+To call those functions : (Python) once imported you can use the function directly `utilities.GPSDist(...), (C++) the functions are static so use as `Utility::GPSDist(...)`.
 Don't hesitate to look at the code directly : [Python](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/scripts/utilities.py)/[Cpp](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/src/utilities.cpp)
 
 # Acting upon the boat
