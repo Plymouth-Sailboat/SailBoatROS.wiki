@@ -12,8 +12,6 @@ To build your own controller class, derive from controller.py.
 All you have to do is implement the control method and return a [geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) ROS Message according to the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) :
 
 ```python
-import sys
-sys.path.append('../')
 from controller import Controller
 import rospy
 
