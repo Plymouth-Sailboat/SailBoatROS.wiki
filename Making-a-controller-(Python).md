@@ -13,16 +13,17 @@ All you have to do is implement the control method and return a [geometry_msgs::
 
 ```python
 from controller import Controller
+from controller import MODE
 import rospy
 
 class My_Controller(Controller):
         def __init__(self, name, looprate):
-		Controller.__init__(self,name, looprate, <CONTROLLER::MODE>)
+		Controller.__init__(self,name, looprate, <MODE>)
 	def control(self):
 		#Add your control algorithm here
                 return TwistMessage
 ```
-Edit `<CONTROLLER::MODE>` according to the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) you want to use.
+Edit `<MODE>` according to the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) you want to use.
 
 # Protected Members
 You have access to multiple methods and variables to help you implement your own controller :
