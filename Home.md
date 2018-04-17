@@ -4,6 +4,23 @@ Please see the [Arduino Repo wiki](https://github.com/Plymouth-Sailboat/SailBoat
 
 The Arduino acts as a gathering interface for all sensors and give their access to the computer which can then apply its control schemes directly to the motors. The Raspberry PI here acts as the main computer on which the high-level control algorithms are launched.
 
+## ROS node
+All the data from the Arduino is sent via [rosserial_python](http://wiki.ros.org/rosserial_python) node. The topics created by the Arduino are : 
+
+Publishers : 
+- `/GPS` ([gps_common::GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html)) : GPS data of the boat
+- `/IMU` ([sensor_msgs::Imu](http://docs.ros.org/api/sensor_msgs/html/msg/Imu.html)) : IMU data of the boat
+- `/IMU_Dv`([geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html)) : Velocity of the boat calculated from the IMU
+- `/wind` ([geometry_msgs::Pose2D](http://docs.ros.org/api/geometry_msgs/html/msg/Pose2D.html)) : Wind direction and speed
+- `/rudderAngle` (float) : float containing the actual rudder angle
+- `/sailAngle` (float) : float containing the actual sail angle
+
+Subscribers : 
+- `/sailboat_cmd` ([geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html)) : Topic to send command to
+- `/sailboat_msg` ([std_msgs::String](http://docs.ros.org/api/std_msgs/html/msg/String.html)) : Topic to send messages to
+
+When the boat is launched, the rosserial_python node is called from a group called `sailboat`. To subscribe to a published topic you then have to subscribe to `/sailboat/<published_topic>` e.g. `/sailboat/GPS`.
+
 ## Control Schemes
 To have an idea of the controllers accessible in the Raspberry PI please refer to the [Controls List](/Plymouth-Sailboat/SailBoatROS/wiki/Controllers-List)
 
