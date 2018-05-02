@@ -1,4 +1,4 @@
-# What is the sailboat simulator ?
+## What is the sailboat simulator ?
 
 To test your own controller without implement it inside a real robot, a simulation of the sailboat has been developed. This simulator sends messages which should come from Arduino, like GPS, Imu, wind sensor, sail and rudder angle. Messages broadcast by the control is received by simulator which evaluate the behaviour of the sailboat and provide sensors information and display information.
 
@@ -6,14 +6,14 @@ To test your own controller without implement it inside a real robot, a simulati
 
 Default values of the sailboat parameter are implemented. These one can be modified using the following command:
 
-` -lat` : Latitude
- `-long` : Longitude
-` -head` : Heading 
-` -tw` : true wind orientation 
-` -atw` : true wind veloctity 
-` -latrf` : Latitude reference
-` -longrf` : Longitude reference
-` -v` : display information
+* ` -lat` : Latitude
+*  `-long` : Longitude
+* ` -head` : Heading 
+* ` -tw` : true wind orientation 
+* ` -atw` : true wind veloctity 
+* ` -latrf` : Latitude reference
+* ` -longrf` : Longitude reference
+* ` -v` : display information
 
 Note value of `-head` and `-tw` must be enter in degree. Parameters of the sailboat dynamic can be modified in the script `parameters`.
 
@@ -21,12 +21,12 @@ Note value of `-head` and `-tw` must be enter in degree. Parameters of the sailb
 
 The simulation provides the following message:
 
-`/GPS` (gps_common::GPSFix) : GPS data of the boat
-`/IMU` (sensor_msgs::Imu) : IMU data of the boat
-`/IMU_Dv` (geometry_msgs::Twist) : Velocity of the boat calculated from the IMU
-`/wind` (geometry_msgs::Pose2D) : Wind direction and speed
-`/rudderAngle` (float) : float containing the actual rudder angle
-`/sailAngle` (float) : float containing the actual sail angle 
+* `/GPS` (gps_common::GPSFix) : GPS data of the boat
+* `/IMU` (sensor_msgs::Imu) : IMU data of the boat
+* `/IMU_Dv` (geometry_msgs::Twist) : Velocity of the boat calculated from the IMU
+* `/wind` (geometry_msgs::Pose2D) : Wind direction and speed
+* `/rudderAngle` (float) : float containing the actual rudder angle
+* `/sailAngle` (float) : float containing the actual sail angle 
 
 All these messages are described [here](https://github.com/Plymouth-Sailboat/SailBoatROS/wiki).
 
