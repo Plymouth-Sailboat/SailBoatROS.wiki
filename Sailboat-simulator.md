@@ -4,7 +4,7 @@ To test your own controller without implement it inside a real robot, a simulati
 
 ## Simulation parameter
 
-Default values of the sailboat parameter are implemented. These one can be modified using the following command:
+Default values of the sailboat parameters are implemented. These ones can be modified using the following command:
 
 * ` -lat` : Latitude
 *  `-long` : Longitude
@@ -32,4 +32,4 @@ All these messages are described [here](https://github.com/Plymouth-Sailboat/Sai
 
 ## Simulation plot
 
-A simulate sailboat is plot to show sailboat trajectory, sail angle and rudder angle. However, since GPS coordinate can provide very large distance, plot parameters can need to be modified to centre display on your sailboat. Parameters ` -atw` and ` -longrf` define the centre of the display.
+A simulate sailboat is display to show sailboat trajectory, sail angle and rudder angle. However, since GPS coordinate can provide very large distance, plot parameters can need to be modified to centre display on your sailboat. Parameters ` -atw` and ` -longrf` define the centre of the display. If modifications need to be made inside the script, see function `plot_sailboat`.
