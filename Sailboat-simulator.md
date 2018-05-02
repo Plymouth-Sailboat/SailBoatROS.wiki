@@ -1,6 +1,6 @@
 ## What is the sailboat simulator ?
 
-To test your own controller without implement it inside a real robot, a simulation of the sailboat has been developed. This simulator sends messages which should come from Arduino, like GPS, Imu, wind sensor, sail and rudder angle. Messages broadcast by the control is received by simulator which evaluate the behaviour of the sailboat and provide sensors information and display information.
+To test your own controller without implement it inside a real robot, a simulation of the sailboat has been developed. This simulator sends messages which should come from Arduino, like GPS, Imu, wind sensor, sail and rudder angle. Messages broadcast by controls are received by simulator, which evaluates the behaviour of the sailboat and provide sensors information for controllers.
 
 ## Simulation parameter
 
