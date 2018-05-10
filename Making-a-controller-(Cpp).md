@@ -51,6 +51,7 @@ You have access to multiple methods and variables to help you implement your own
 * `rudderAngle` (float) : float containing the actual rudder angle
 * `sailAngle` (float) : float containing the actual sail angle
 * `n` (ros::NodeHandle) : In case you want to subscribe to other topics
+
 In case the boat has a 2nd rudder, it can be accessed by : 
 * `rudder2Angle` (float) : float containing the actual 2nd rudder angle
 
