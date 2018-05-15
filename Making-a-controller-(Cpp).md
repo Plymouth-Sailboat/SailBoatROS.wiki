@@ -16,20 +16,40 @@ To build your own controller class, derive from controller.hpp.
 Make sure to initialize the base class with the controller name, the loop rate and the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode).
 Here is a template of a controller with the bare minimum requirements :  
 
+
+\<MyController>.hpp
+```cpp
+#ifndef MYCONTROLLER_HPP
+#define MYCONTROLLER_HPP
+
+namespace Sailboat{
+    class MyController : public Controller{
+            MyController(std::string name, int looprate) 
+                : Controller(name,looprate, <CONTROLLER::MODE>){}
+        
+            public:
+		    void setup(ros::NodeHandle* n);
+		    geometry_msgs::Twist control();
+
+            ...
+    };
+}
+#endif
+```
+
 \<MyController>.cpp
 ```cpp
-#include "controller.hpp"
+#include "<MyControllerNodeFolder>/<MyController>.hpp"
 
-class MyController : public Controller{
-        MyController(std::string name, int looprate) 
-            : Controller(name,looprate, <CONTROLLER::MODE>){}
-        
-        public:
-		void setup(ros::NodeHandle* n);
-		geometry_msgs::Twist control();
+void <MyController>::setup(ros::NodeHandle* n){
+    ...
+}
 
-                ...
-};
+geometry_msgs::Twist <MyController>::control(){
+    ...
+
+    return TwistMessage;
+}
 ```
 Edit `<CONTROLLER::MODE>` depending on the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) you want to use.
 
