@@ -19,12 +19,14 @@ Here is a template of a controller with the bare minimum requirements :
 
 \<MyController>.hpp
 ```cpp
-#ifndef MYCONTROLLER_HPP
-#define MYCONTROLLER_HPP
+#ifndef <MYCONTROLLER>_HPP
+#define <MYCONTROLLER>_HPP
+
+#include "controller.hpp" //Includes the Controller class which initialize automatically all the communication with the arduino
 
 namespace Sailboat{
-    class MyController : public Controller{
-            MyController(std::string name, int looprate) 
+    class <MyController> : public Controller{
+            <MyController>(std::string name, int looprate) 
                 : Controller(name,looprate, <CONTROLLER::MODE>){}
         
             public:
@@ -60,6 +62,8 @@ geometry_msgs::Twist control();
 ```
 * The setup method is the method called at the start of the node. You can add subscribers, publishers or just initialize your variables.
 * The control method should return a [geometry_msgs::Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) ROS Message according to the [Arduino Mode](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode).
+
+Don't be afraid to Copy/Paste these codes. Just be careful to change all the names accordingly (everything in brackets).
 
 # Protected Members
 You have access to multiple methods and variables to help you implement your own controller :
