@@ -4,7 +4,7 @@ We will try to add as much autonomous sailboat controls as possible, test them a
 Please feel free to contact us if your algorithm seems worth putting in our boat ! [Contact Us](http://165.227.238.42/contact/)
 
 ## List of Controls
-* [Potential Field](Potential_Field)
-* [Waypoint Follower](Waypoint_Follower)
-* [Line Follower](Line_Follower)
-* [Position Keeping](Position_Keeping)
+* [Potential Field](Potential-Field)
+* [Waypoint Follower](Waypoint-Follower)
+* [Line Follower](Line-Follower)
+* [Position Keeping](Position-Keeping)
