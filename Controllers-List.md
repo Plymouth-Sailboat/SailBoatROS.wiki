@@ -5,3 +5,6 @@ Please feel free to contact us if your algorithm seems worth putting in our boat
 
 ## List of Controls
 * [Potential Field](Potential_Field)
+* [Waypoint Follower](Waypoint_Follower)
+* [Line Follower](Line_Follower)
+* [Position Keeping](Position_Keeping)
