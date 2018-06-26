@@ -4,6 +4,8 @@ Please see the [Arduino Repo wiki](https://github.com/Plymouth-Sailboat/SailBoat
 
 The Arduino acts as a gathering interface for all sensors and give their access to the computer which can then apply its control schemes directly to the motors. The Raspberry PI here acts as the main computer on which the high-level control algorithms are launched.
 
+To install all the necessary packages please follow [Preparing the Raspberry Pi](/Plymouth-Sailboat/SailBoatROS/wiki/Preparing-the-Raspberry-Pi).
+
 ## ROS node
 All the data from the Arduino is sent via [rosserial_python](http://wiki.ros.org/rosserial_python) package with `serial_node.py` node. The topics created by the Arduino are : 
 
