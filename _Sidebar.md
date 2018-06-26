@@ -1,4 +1,5 @@
 * [Home](/Plymouth-Sailboat/SailBoatROS/wiki/)
+* [Preparing the Raspberry Pi](/Plymouth-Sailboat/SailBoatROS/wiki/Preparing-the-Raspberry-Pi)
 * [Controllers List](/Plymouth-Sailboat/SailBoatROS/wiki/Controllers-List)
   * [Potential Field](/Plymouth-Sailboat/SailBoatROS/wiki/Potential-Field)
   * [Waypoint Follower](/Plymouth-Sailboat/SailBoatROS/wiki/Waypoint-Follower)
