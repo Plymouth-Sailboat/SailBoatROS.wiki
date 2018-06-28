@@ -22,4 +22,4 @@ To call those functions :
 Don't hesitate to look at the code directly : [Python](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/scripts/utilities.py)/[Cpp](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/src/utilities.cpp)
 
 # Acting upon the boat
-The controller class and the control algorithm has to send a message to the boat to act upon its actuators. There are multiple modes as described in the [Arduino wiki](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) that will parse the message given to it and act accordingly.
+The controller class and the control algorithm have to send a message to the boat to act upon its actuators. There are multiple modes as described in the [Arduino wiki](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) that will parse the message given to it and act accordingly.
