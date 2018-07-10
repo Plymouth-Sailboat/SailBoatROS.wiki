@@ -6,6 +6,8 @@ The Arduino acts as a gathering interface for all sensors and give their access 
 
 To install all the necessary packages please follow [Preparing the Raspberry Pi](/Plymouth-Sailboat/SailBoatROS/wiki/Preparing-the-Raspberry-Pi).
 
+You can also install directly the linux environment with the image given [here](Plymouth-Sailboat/SailBoatROS/releases/latest), read the [guide](/Plymouth-Sailboat/SailBoatROS/wiki/Install-the-Image) for the installation.
+
 ## ROS node
 To have a full view of the package go [here](/Plymouth-Sailboat/SailBoatROS/wiki/Sailrobot-Package).
 All the data from the Arduino is sent via [rosserial_python](http://wiki.ros.org/rosserial_python) package with `serial_node.py` node. The topics created by the Arduino are : 
