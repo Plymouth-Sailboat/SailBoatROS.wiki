@@ -6,13 +6,13 @@ First download the Ubuntu Image `sailboat-clone.img.xz` which is a compressed im
 
 Your card is now ready !
 
-The user inside this OS is : 
-username : sailboat
-password : sailboat
+The user inside this OS is :  
+username : sailboat  
+password : sailboat  
 
-The Wifi Hotspot that is launched at start is : 
-SSID : plymouth-sailboat1...
-password : sailboat
+The Wifi Hotspot that is launched at start is :  
+SSID : plymouth-sailboat1...  
+password : sailboat  
 
 ## Expand filesystem
 
