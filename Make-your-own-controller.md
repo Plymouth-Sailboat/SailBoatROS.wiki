@@ -13,13 +13,18 @@ This class includes simple functions to calculate GPS distances between two GPS 
 * `GPSDist(latitude_1, longitude_1, latitude_2, longitude_2)` : calculates the distance between two GPS points
 * `GPSDistFast(latitude_1, longitude_1, latitude_2, longitude_2)` : same as above but faster and less accurate
 * `GPSBearing(latitude_1, longitude_1, latitude_2, longitude_2)` : calculates the departure bearing between two GPS points
+* `GPSToCartesian(latitude, longitude)` : transforms GPS data in cartesian XYZ on earth surface
 * `QuaternionToEuler(w, x, y, z)` : transforms Quaternion to Euler angles
+
+Other functions are standard control functions : 
+* `TackingStrategy(...)` : returns a heading depending on the wind and actual boat heading
+* `StandardCommand(currentHeading, heading, wind)` : returns a rudder and sail optimal command
 
 To call those functions : 
 * (Python) once imported you can use the function directly `utilities.GPSDist(...)`
 * (C++) the functions are static so use as `Utility::GPSDist(...)`.
 
-Don't hesitate to look at the code directly : [Python](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/scripts/utilities.py)/[Cpp](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/catkin_ws/src/sailrobot/src/utilities.cpp)
+**Don't hesitate to look at the code directly** : [Python](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/sailrobot/scripts/utilities.py)/[Hpp](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/sailrobot/include/utilities.hpp)/[Cpp](https://github.com/Plymouth-Sailboat/SailBoatROS/blob/master/sailrobot/src/utilities.cpp)
 
 # Acting upon the boat
 The controller class and the control algorithm have to send a message to the boat to act upon its actuators. There are multiple modes as described in the [Arduino wiki](https://github.com/Plymouth-Sailboat/SailBoatArduinoInterface/wiki/Arduino-Mode) that will parse the message given to it and act accordingly.
