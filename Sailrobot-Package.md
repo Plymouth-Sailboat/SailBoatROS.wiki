@@ -17,7 +17,7 @@ The Potential Field is a well known navigation algorithm using a vector field wi
 
 #### 0.0.0 Used Subscribed Topics
 
-/GPS ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html)  
+/GPS/fix ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html))
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current GPS Coordinates of the sailboat.
 
 /IMU ([sensor_msgs/IMU](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Imu.html))  
@@ -44,7 +44,7 @@ The Waypoint Follower is a simple algorithm that controls the sailboat to go fro
 
 #### 0.1.0 Used Subscribed Topics
 
-/GPS ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html)  
+/GPS/fix ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html))
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current GPS Coordinates of the sailboat.
 
 /IMU ([sensor_msgs/IMU](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Imu.html))  
@@ -68,7 +68,7 @@ The Line Following algorithm can be seen as a Waypoint Follower. The difference 
 
 #### 0.2.0 Used Subscribed Topics
 
-/GPS ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html)  
+/GPS/fix ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html))
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current GPS Coordinates of the sailboat.
 
 /IMU ([sensor_msgs/IMU](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Imu.html))  
@@ -92,7 +92,7 @@ The keeping position algorithm is hard. The sailboat has to stay in position cen
 
 #### 0.3.0 Used Subscribed Topics
 
-/GPS ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html)  
+/GPS/fix ([common_msgs/GPSFix](http://docs.ros.org/hydro/api/gps_common/html/msg/GPSFix.html))
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current GPS Coordinates of the sailboat.
 
 /IMU ([sensor_msgs/IMU](http://docs.ros.org/kinetic/api/sensor_msgs/html/msg/Imu.html))  
