@@ -10,9 +10,11 @@ The user inside this OS is :
 username : sailboat  
 password : sailboat  
 
-The Wifi Hotspot that is launched at start is :  
-SSID : plymouth-sailboat1...  
-password : sailboat  
+~~The Wifi Hotspot that is launched at start is :~~  
+~~SSID : plymouth-sailboat1...~~  
+~~password : sailboat~~
+
+**Note :** The wifi hotspot doesn't work anymore on the new image with the Raspberry Pi 3B+. The raspberry pi has to be connected using a monitored to add a Wifi connection before accessing using ssh.  
 
 ## Expand filesystem
 
