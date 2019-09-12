@@ -7,6 +7,8 @@
   * [Waypoint Follower](/Plymouth-Sailboat/SailBoatROS/wiki/Waypoint-Follower)
   * [Line Follower](/Plymouth-Sailboat/SailBoatROS/wiki/Line-Follower)
   * [Position Keeping](/Plymouth-Sailboat/SailBoatROS/wiki/Position-Keeping)
+  * [Identification](/Plymouth-Sailboat/SailBoatROS/wiki/Identification)
+  * [MPC](/Plymouth-Sailboat/SailBoatROS/wiki/Model-Predictive-Control)
 * [Make your own controller](/Plymouth-Sailboat/SailBoatROS/wiki/Make-your-own-controller)
   * [Controller (c++)](/Plymouth-Sailboat/SailBoatROS/wiki/Making-a-controller-(Cpp))
   * [Controller (python)](/Plymouth-Sailboat/SailBoatROS/wiki/Making-a-controller-(Python))
