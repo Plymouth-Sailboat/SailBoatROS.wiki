@@ -2,6 +2,7 @@
 * [Install the Image](/Plymouth-Sailboat/SailBoatROS/wiki/Install-the-Image)
 * [Preparing the Raspberry Pi](/Plymouth-Sailboat/SailBoatROS/wiki/Preparing-the-Raspberry-Pi)
 * [Sailrobot Package](/Plymouth-Sailboat/SailBoatROS/wiki/Sailrobot-Package)
+* [Simulation](/Plymouth-Sailboat/SailBoatROS/wiki/Simulation)
 * [Controllers List](/Plymouth-Sailboat/SailBoatROS/wiki/Controllers-List)
   * [Potential Field](/Plymouth-Sailboat/SailBoatROS/wiki/Potential-Field)
   * [Waypoint Follower](/Plymouth-Sailboat/SailBoatROS/wiki/Waypoint-Follower)
