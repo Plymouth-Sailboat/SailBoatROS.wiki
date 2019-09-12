@@ -14,7 +14,7 @@ password : sailboat
 ~~SSID : plymouth-sailboat1...~~  
 ~~password : sailboat~~
 
-**Note :** The wifi hotspot doesn't work anymore on the new image with the Raspberry Pi 3B+. The raspberry pi has to be connected using a monitored to add a Wifi connection before accessing using ssh.  
+**Note :** The wifi hotspot doesn't work anymore on the new image with the Raspberry Pi 3B+. The raspberry pi has to be connected using a monitor to add a Wifi connection before accessing using ssh.  
 
 ## Expand filesystem
 
