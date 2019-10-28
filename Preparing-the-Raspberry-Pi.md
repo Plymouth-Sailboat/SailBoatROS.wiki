@@ -1,4 +1,8 @@
 **This method is obsolete. The new image does not have a hotspot wifi. Consider reading the [README](https://github.com/Plymouth-Sailboat/SailBoatROS).**
+
+---
+
+
 We are going to prepare the Raspberry Pi to get the packages and the controls running using the [Ubiquity Robotics image](https://downloads.ubiquityrobotics.com/).  
 All of the necessary installation information is available on the [README](https://github.com/Plymouth-Sailboat/SailBoatROS) page of this repository. This is a step by step guide to get it installed.
 
