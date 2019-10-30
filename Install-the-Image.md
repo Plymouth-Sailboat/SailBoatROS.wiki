@@ -35,3 +35,15 @@ To do so, go into the Raspberry Pi and execute the following commands :
 sudo raspi-config --expand--rootfs
 sudo reboot
 ```
+
+## Be up-to-date
+
+The image might be behind and might miss some essential fixes. Make sure to update the package.
+
+Update everything to be up-to-date :  
+```
+cd ~/ros_catkin/src
+git pull
+cd ../
+catkin_make
+```
