@@ -2,7 +2,7 @@ An SD Card image is available [here](https://github.com/Plymouth-Sailboat/SailBo
 
 # Writing to Card
 
-First download the Ubuntu Mate Image `sailboat_....img.xz` which is a compressed image. You can then plug your SD card and launch Etcher to upload the image to the Card.
+First download the [latest release](https://github.com/Plymouth-Sailboat/SailBoatROS/releases/latest) of the Ubuntu Mate Image `sailboat_....img.xz` which is a compressed image. You can then plug your SD card and launch Etcher to upload the image to the Card.
 
 Your card is now ready !
 
