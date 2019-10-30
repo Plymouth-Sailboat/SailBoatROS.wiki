@@ -1,4 +1,4 @@
-**This method is obsolete. The new image does not have a hotspot wifi. Consider reading the [README](https://github.com/Plymouth-Sailboat/SailBoatROS).**
+**This method only applies to the Raspberry Pi 3B. If you have a Raspberry Pi 3B+, follow the instructions in [README](https://github.com/Plymouth-Sailboat/SailBoatROS).**
 
 ---
 
