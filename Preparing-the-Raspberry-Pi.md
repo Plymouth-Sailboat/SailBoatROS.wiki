@@ -1,4 +1,4 @@
-**This method only applies to the Raspberry Pi 3B. If you have a Raspberry Pi 3B+, follow the instructions in [README](https://github.com/Plymouth-Sailboat/SailBoatROS).**
+**This method only applies to the Raspberry Pi 3B. If you have a Raspberry Pi 3B+, follow the instructions in [README](https://github.com/Plymouth-Sailboat/SailBoatROS) or [install the latest image](https://github.com/Plymouth-Sailboat/SailBoatROS/releases/latest) directly.**
 
 ---
 
